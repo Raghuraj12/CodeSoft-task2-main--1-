@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NovaEdge - Modern Landing Page</title>
+<style>
+    * {margin: 0; padding: 0; box-sizing: border-box;}
+    body {font-family: 'Segoe UI', sans-serif; background: #f6f5f2; color: #333;}
+
+    /* Navbar */
+    nav {
+        background: #0f172a;
+        padding: 1rem 5%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        position: sticky;
+        top: 0;
+        z-index: 100;
+    }
+    nav h1 {color: #f97316; font-weight: bold;}
+    nav ul {list-style: none; display: flex; gap: 1.5rem;}
+    nav ul li a {color: white; text-decoration: none; font-weight: 500;}
+    nav ul li a:hover {color: #f97316;}
+
+    /* Hero Section */
+    .hero {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        min-height: 90vh;
+        background: #0f172a;
+        color: white;
+        padding: 3rem 5%;
+        gap: 2rem;
+    }
+    .hero-text {
+        flex: 1 1 400px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+    .hero-text h2 {font-size: 2.8rem; margin-bottom: 1rem;}
+    .hero-text p {margin-bottom: 2rem; line-height: 1.6;}
+    .btn {
+        background: #f97316;
+        color: white;
+        padding: 0.8rem 1.5rem;
+        text-decoration: none;
+        border-radius: 6px;
+        font-weight: bold;
+        transition: 0.3s;
+        display: inline-block;
+    }
+    .btn:hover {background: #ea580c;}
+    .hero-img {
+        flex: 1 1 400px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 1rem;
+    }
+    .hero-img img {
+        max-width: 100%;
+        height: auto;
+        border-radius: 15px;
+        box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+        object-fit: cover;
+    }
+
+    /* Features Section */
+    .features {
+        padding: 4rem 5%;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 2rem;
+    }
+    .card {
+        background: white;
+        padding: 2rem;
+        border-radius: 12px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        transition: 0.3s;
+        border-top: 5px solid #f97316;
+    }
+    .card:hover {transform: translateY(-5px);}
+    .card h3 {margin-bottom: 0.5rem; color: #f97316;}
+
+    /* About Section */
+    .about {
+        background: #f97316;
+        color: white;
+        padding: 4rem 5%;
+        text-align: center;
+        border-top-left-radius: 50px;
+        border-top-right-radius: 50px;
+    }
+    .about p {max-width: 800px; margin: auto; line-height: 1.6;}
+
+    /* Footer */
+    footer {
+        background: #0f172a;
+        color: white;
+        text-align: center;
+        padding: 1.5rem;
+    }
+
+    @media (max-width: 768px) {
+        .hero {flex-direction: column;}
+        .hero-text h2 {font-size: 2rem; text-align: center;}
+        .hero-text p {text-align: center;}
+        .hero-text a {align-self: center;}
+    }
+</style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav>
+    <h1>NovaEdge</h1>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#about">About</a></li>
+    </ul>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero" id="home">
+    <div class="hero-text">
+        <h2>Innovative Solutions for Your Business</h2>
+        <p>We craft digital experiences that are bold, impactful, and tailored to your brand's unique vision.</p>
+        <a href="#features" class="btn">Get Started</a>
+    </div>
+    <div class="hero-img">
+        <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=800&q=80" alt="Business Growth">
+    </div>
+</section>
+
+<!-- Features Section -->
+<section class="features" id="features">
+    <div class="card">
+        <h3>Creative Design</h3>
+        <p>Our designs are tailored to make your brand stand out and engage your audience effectively.</p>
+    </div>
+    <div class="card">
+        <h3>Responsive Layout</h3>
+        <p>From desktop to mobile, we ensure your site looks perfect on every screen size.</p>
+    </div>
+    <div class="card">
+        <h3>Performance First</h3>
+        <p>Fast-loading websites optimized for SEO and user experience.</p>
+    </div>
+</section>
+
+<!-- About Section -->
+<section class="about" id="about">
+    <h2>About Us</h2>
+    <p>
+        NovaEdge is a forward-thinking web agency dedicated to delivering high-quality digital products.
+        Our team blends creativity, technology, and strategy to produce outstanding results.
+    </p>
+</section>
+
+<!-- Footer -->
+<footer>
+    © 2025 NovaEdge. All Rights Reserved.
+</footer>
+
+</body>
+</html>
